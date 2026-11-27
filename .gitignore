@@ -1,0 +1,14 @@
+*.lib
+*.db
+*.lef
+*.gds
+xcelium.d/
+*.shm/
+*.vcd
+*.log*
+*.cmd*
+.simvision/
+qaLog.txt
+xrun.history
+xrun.key
+synth_gpdk/
